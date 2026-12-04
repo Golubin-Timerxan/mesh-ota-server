@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "0.26.0",
+  "url": "",
+  "sha256": "",
+  "sig": "",
+  "min_hw": "heltec_v4",
+  "force": false,
+  "force_id": 0,
+  "rollout": {"percent": 100}
+}

@@ -2,12 +2,12 @@
   "schema": 1,
   "channel": "stable",
   "version": "0.28.0",
-  "url": "https://golubin-timerxan.github.io/mesh-ota-server/firmware/geo-full-test/mayak.bin",
-  "sha256": "b99190ccb97424163659fd32c1ec48ed8064d54e126f0b58d3ab0dc7f44bd89c",
+  "url": "https://golubin-timerxan.github.io/mesh-ota-server/firmware/0.28.0/mayak.bin",
+  "sha256": "b2e4993e4319e89ae9de3c6ea096124b4522670a4fd7c1bba3ce8649c1536941",
   "sig": "",
   "min_hw": "heltec_v4",
-  "force": true,
-  "force_id": 1796637850,
+  "force": false,
+  "force_id": 0,
   "rollout": {
     "percent": 100
   }

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "0.31.0",
+  "url": "https://golubin-timerxan.github.io/mesh-ota-server/firmware/0.31.0/mayak.bin",
+  "sha256": "4e8a327a162542acab374b247ab9759f67758e9387d170c804d5c11b9a99c9d4",
+  "sig": "",
+  "min_hw": "heltec_v4",
+  "force": false,
+  "force_id": 0,
+  "rollout": {
+    "percent": 100
+  }
+}

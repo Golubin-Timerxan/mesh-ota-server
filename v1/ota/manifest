@@ -1,14 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.40.0",
-  "url": "https://golubin-timerxan.github.io/mesh-ota-server/firmware/0.40.0/mayak.bin",
-  "sha256": "80f49de0a3d58abb8fe1121b807316b1094a0fba880eaff2704d9910a036ca97",
+  "version": "0.0.0",
+  "url": "",
+  "sha256": "",
   "sig": "",
   "min_hw": "heltec_v4",
   "force": false,
   "force_id": 0,
   "rollout": {
-    "percent": 100
-  }
+    "percent": 0
+  },
+  "disabled": true,
+  "note": "OTA rollout suspended pending Wi-Fi stability verification on physical ESP32-S3"
 }
